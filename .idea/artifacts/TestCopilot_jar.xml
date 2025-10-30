@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" build-on-make="true" name="TestCopilot:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/TestCopilot_jar</output-path>
+    <root id="archive" name="TestCopilot.jar">
+      <element id="module-output" name="TestCopilot" />
+    </root>
+  </artifact>
+</component>

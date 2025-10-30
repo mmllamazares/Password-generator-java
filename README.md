@@ -10,7 +10,6 @@ Archivos:
 Compilar y ejecutar (Windows, cmd.exe):
 
 ```cmd
-cd C:\Users\llama\Documents\NetBeansProjects\TestCopilot
 javac -d out src\passwordgen\*.java
 java -cp out passwordgen.Main
 ```
